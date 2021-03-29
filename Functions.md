@@ -16,5 +16,14 @@
 
    * Multimodal Machine Learning model: a combination of Skeleton Points and Depth Map.
 
+- Support send an e-mail to certain receiver when detect fall.
+
+## Bad Posture of Watching TV Detection
+
+- Support detecting `Bad Posture of Watching TV` based a set of rules.
+
+- Support detecting whether a person is in the selected area.
+
+
 
 
